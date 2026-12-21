@@ -6,6 +6,11 @@
 
 One line from a houseplant that has given up (at most 160 characters), written by `main.py` to `/output/entry.txt`. The watering schedule is no longer being consulted.
 
+## Why it lands
+
+No drama, no plea for water — just a plant that has quietly reclassified
+itself as furniture and handed in its notice one leaf at a time.
+
 ## Run it
 
 ```sh

@@ -14,7 +14,7 @@ LINE = (
 
 
 def main():
-    # The watering schedule is no longer being consulted.
+    # The watering schedule is no longer being consulted, ever.
     assert 1 <= len(LINE) <= 160, len(LINE)
     os.makedirs("/output", exist_ok=True)
     with open("/output/entry.txt", "w", encoding="utf-8") as fh:
