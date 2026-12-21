@@ -1,16 +1,20 @@
 #!/usr/bin/env python3
 """Decor With a Resignation Letter.
 
-Writes one line (at most 160 characters) to /output/entry.txt.
+Writes one line from a houseplant that has given up
+(at most 160 characters) to /output/entry.txt.
 """
 
 import os
 
-LINE = "Water me, don't water me — I've stopped checking; at this point I'm just decor with a slow, leafy resignation letter."
+LINE = (
+    "Water me, don't water me — I've stopped checking; at this point "
+    "I'm just decor with a slow, leafy resignation letter."
+)
 
 
 def main():
-    # One line, inside the gate; the joke does the rest.
+    # The watering schedule is no longer being consulted.
     assert 1 <= len(LINE) <= 160, len(LINE)
     os.makedirs("/output", exist_ok=True)
     with open("/output/entry.txt", "w", encoding="utf-8") as fh:
